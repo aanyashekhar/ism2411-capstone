@@ -1,5 +1,7 @@
 # ism2411-capstone
 
+LINK TO VIDEO: https://youtu.be/Z8VEDMD_Q84  
+
 """
 ISM2411 Capstone — Retail Analysis
 Author: Aanya Shekhar
@@ -11,4 +13,6 @@ Business Questions:
   3. in each consumer segment, which product category produces the most revenue?
 
 AI Disclosure: Used AI to help debugging
+
+
 """
